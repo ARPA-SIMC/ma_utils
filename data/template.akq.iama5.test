@@ -32,14 +32,14 @@
 !-------------------------------------------------------------------------------
 
 ! Parametri 3D model layers
-reftime: >=2025-12-03 01, <=2025-12-04 00
+reftime: =2025
 product: t or u or v or pr or q or qc or qr or qi or qs or qg
 !level: laypbl65
-level: layers
+level: GRIB2D,150,0,65,150,0,66 or GRIB2D,150,0,64,150,0,65 or GRIB2D,150,0,63,150,0,64 or GRIB2D,150,0,62,150,0,63 or GRIB2D,150,0,61,150,0,62 or GRIB2D,150,0,60,150,0,61 or GRIB2D,150,0,59,150,0,60 or GRIB2D,150,0,58,150,0,59 or GRIB2D,150,0,57,150,0,58 or GRIB2D,150,0,56,150,0,57 or GRIB2D,150,0,55,150,0,56 or GRIB2D,150,0,54,150,0,55 or GRIB2D,150,0,53,150,0,54 or GRIB2D,150,0,52,150,0,53 or GRIB2D,150,0,51,150,0,52 or GRIB2D,150,0,50,150,0,51 or GRIB2D,150,0,49,150,0,50 or GRIB2D,150,0,48,150,0,49 or GRIB2D,150,0,47,150,0,48 or GRIB2D,150,0,46,150,0,47 or GRIB2D,150,0,45,150,0,46 or GRIB2D,150,0,44,150,0,45 or GRIB2D,150,0,43,150,0,44 or GRIB2D,150,0,42,150,0,43 or GRIB2D,150,0,41,150,0,42 or GRIB2D,150,0,40,150,0,41 or GRIB2D,150,0,39,150,0,40 or GRIB2D,150,0,38,150,0,39
 timerange: an
 #
 ! Velocità verticale 3D
-reftime: >=2025-12-03 01, <=2025-12-04 00
+reftime: =2025
 !product: w
 product: GRIB2,,0,2,9
 !level: levels
@@ -47,33 +47,37 @@ level: GRIB2S,150,0,
 timerange: an
 #
 ! Parametri superficiali istantanei
-reftime: >=2025-12-03 01, <=2025-12-04 00
-product: pr or t or tcc or clay or gzo or alb
-level: g00 or lcl or lcm or lch
+reftime: =2025
+!product: pr or t or tcc or clay or gzo or alb
+product: pr or t or tcc or GRIB2,80,0,6,22 or gzo or alb
+!level: g00 or lcl or lcm or lch
+level: g00 or GRIB2D,100,0,80000,1 or GRIB2D,100,0,40000,100,0,80000 or GRIB2D,100,0,0,100,0,40000 
 timerange: an
 #
-! Parametri superficiali istantaneia - turbolenza (post-processing)
-reftime: >=2025-12-03 01, <=2025-12-04 00
-!product: ipgtlm or hmixdia or ustardia or modia or wstardia or molm or ustarlm
-product: GRIB2,,0,7,202 or GRIB2,,0,7,210 or GRIB2,,0,7,211 or GRIB2,,0,7,212 or GRIB2,,0,7,213 or GRIB2,,0,7,200 or GRIB2,,0,7,201
+! Parametri superficiali istantanei - turbolenza (post-processing)
+reftime: =2025
+!product: hmixdia or ipgtlm or molm or ustardia or wstardia or modia or ustarlm
+product: GRIB2,,0,7,212 or GRIB2,,0,7,202 or GRIB2,,0,7,200 or GRIB2,,0,7,211 or GRIB2,,0,7,213 or GRIB2,,0,7,210 or GRIB2,,0,7,201
 level: g00
 timerange: an
 #
-! Parametri superficiali e vicino superficie elaborati (reftime = inizio intervallo!)
-reftime: >=2025-12-03 00, <=2025-12-03 23
+! Parametri superficiali e vicino superficie elaborati
+! NB: reftime nei grib e' "inizio intervallo", in seriet "fine intervallo" (come grib1).
+!   Il reftime di questo gruppo deve quindi essere anticipato di 1h rispetto alle altre sezioni
+reftime: >=2024-12-31 23, <=2025-12-31 22
 product: tp or rain_gsp or snow_gsp or swbudg or lwbudg or shf or lhf or radir or radif or vmax
 level: g00 or g10
 timerange: aa0001 or ac0001 or am0001
 #
 ! Parametri vicino alla superficie istantanei
-reftime: >=2025-12-03 01, <=2025-12-04 00
+reftime: =2025
 product: t or td or u or v or mslp
 !level: g02 or g10 or msl
 level: GRIB2S,103,3,2000 or g10 or msl
 timerange: an
 #
 ! Parametri nel suolo
-reftime: >=2025-12-03 01, <=2025-12-04 00
+reftime: =2025
 product: st or ssw
 level: ug or lug
 timerange: an

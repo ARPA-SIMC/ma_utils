@@ -166,7 +166,7 @@ SUBROUTINE write_help
 
 !            123456789012345678901234567890123456789012345678901234567890123456789012345
 WRITE (*,*) "Uso: grib_set_scanning.exe [-h] filein fileout out_scanning"
-WRITE (*,*) "out_scanning e' un intero a tre cifre IJK:"
+WRITE (*,*) "out_scanning: stringa corrispondente a un intero a tre cifre IJK:"
 WRITE (*,*) "I: chiave ""iScansNegatively"" (al momento solo 0)"
 WRITE (*,*) "J: chiave ""jScansPositively"" (ECMWF: 0; COSMO: 1)"
 WRITE (*,*) "K: chiave ""jPointsAreConsecutive"" (al momento solo 0)"

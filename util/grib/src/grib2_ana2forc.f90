@@ -1,7 +1,7 @@
 PROGRAM grib2_ana2forc
 !--------------------------------------------------------------------------
 ! Legge una serie di analisi orarie di 1 par/liv, ordinate per reftime
-! Le riscrive come previsioni previsioni, con reftime uguale all'istante iniziale
+! Le riscrive come previsioni, con reftime uguale all'istante iniziale
 ! Programma pensato per riscrivere le analisi Iama come se fossero forecast:
 ! accetta in input solo queste, con contolli rigidi (se utile, potrebbe essere
 ! generalizzato)
@@ -37,7 +37,7 @@ PROGRAM grib2_ana2forc
 ! Comando per debug:
 ! grib_get -f -w typeOfLevel=surface -p productDefinitionTemplateNumber,hour,forecastTime,lengthOfTimeRange,typeOfStatisticalProcessing,shortName,minimum,average,maximum
 !  
-!                                          Versione 1.0.0 Enrico 03/04/2026
+!                                          Versione 1.1.0 Enrico 24/06/2026
 !--------------------------------------------------------------------------
 
 USE grib_api

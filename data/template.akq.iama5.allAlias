@@ -50,9 +50,9 @@ product: pr or t or tcc or clay or gzo or alb
 level: g00 or lcl or lcm or lch
 timerange: an
 #
-! Parametri superficiali istantaneia - turbolenza (post-processing)
+! Parametri superficiali istantanei - turbolenza (post-processing)
 reftime: =2025-10-21
-product: ipgtlm or hmixdia or ustardia or modia or wstardia or molm or ustarlm
+product: hmixdia or ipgtlm or molm or ustardia or wstardia or modia or ustarlm
 level: g00
 timerange: an
 #

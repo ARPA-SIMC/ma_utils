@@ -131,6 +131,7 @@ function write_help
   echo "-mon=FILE scrive su FILE le date estratte, man man che vengono elaborate"
   echo "-h:       visualizza questo help"
   echo ""
+  echo "Per modificare la dir di lavoro, asegnare la vaiabile \$AK_TEMP"
   echo "Per usare versioni di lavoro di programmi e tabelle, esportare le variabili:"
   echo "          MA_UTILS_DAT, MA_UTILS_SVN, LIBSIM_DATA, DBA_TABLES, LIBSIM_SVN"
   echo ""

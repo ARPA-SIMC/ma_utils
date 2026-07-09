@@ -30,7 +30,7 @@ MODULE seriet_utilities
 ! Una soluzione migliore sarebbe modificare vg6d_getpoint in modo da 
 ! elaborare ogni punto separatamente, e poi appendere i risultati.
 !
-!                                         Versione 1.2.0, Enrico 24/03/2016
+!                                         Versione 1.3.0, Enrico 07/07/2026
 !--------------------------------------------------------------------------
 
 USE datetime_class
@@ -114,10 +114,11 @@ END INTERFACE
 ! NB: i valori di varliv_*(4:5,:) possono essere 0 o mancanti
 
 ! Albedo
-INTEGER, PARAMETER :: nvl_alb = 2
+INTEGER, PARAMETER :: nvl_alb = 3
 INTEGER, PARAMETER :: varliv_alb(6,nvl_alb) = RESHAPE((/ &
- -999,  2, 84,  1,  0,  0, &
- -999,200,124,  1,  0,  0 /), &
+    0, 19,  1,  1,-999,-999, &
+ -999,  2, 84,  1,   0,   0, &
+ -999,200,124,  1,   0,   0 /), &
   (/6,nvl_alb/) )
 
 ! Roughness
@@ -125,7 +126,7 @@ INTEGER, PARAMETER :: nvl_z0 = 2
 INTEGER, PARAMETER :: varliv_z0(6,nvl_z0) = RESHAPE((/ &
  -999,  2, 83,  1,  0,  0, &
  -999,200,123,  1,  0,  0 /), &
-  (/6,nvl_alb/) )
+  (/6,nvl_z0/) )
 
 ! Orografia
 INTEGER, PARAMETER :: nvl_orog = 4
