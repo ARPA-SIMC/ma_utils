@@ -49,6 +49,7 @@ lmtosc       46   44   -8.120  -15.563    2.000  -12.875   10.000   57.500 010 !
 maccaod     181   91    6.000   43.000   15.000   47.500    0.000    0.000 000 ! Dati AOD-MACC nell'archivio locale radicchio (0.05 x 0.05)
 maccbpa      90   55    5.500   42.550   14.450   47.450    0.000    0.000 000 ! Dati PM10-MACC per verifica ENS 2014 (0.1 x 0.1)
 med025      173   65   -6.000   30.000   37.000   46.000    0.000    0.000 000 ! Area IFS-ECMWF Mediterraneo (0.25 x 0.25)
+nwptsita    641  641    5.500   34.500   21.500   47.300    0.000    0.000 010 ! Zoom NWP-TS per verifica Ita (0.25 x 0.2)
 prvbpa       24   16    4.000   41.500   15.500   49.000    0.000    0.000 010 ! Area Prev'Air richiesta da CTN per BC su BPA (0.5 x 0.5)
 prvemr       19   11    5.500   42.500   14.500   47.500    0.000    0.000 010 ! Area Prev'Air richiesta da EmR, operativa (0.5 x 0.5)
 prvita       33   29    3.500   35.500   19.500   49.500    0.000    0.000 010 ! Area Prev'Air richiesta da EmR, run off-line 2006 (0.5 x 0.5)

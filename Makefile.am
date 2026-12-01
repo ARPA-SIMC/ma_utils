@@ -69,10 +69,12 @@ datafilelist = \
  $(top_srcdir)/data/LAMAZ_orog_20120606.ctl \
  $(top_srcdir)/data/LAMAZ_orog_20120606.idx \
  $(top_srcdir)/data/marks_emr.dat \
+ $(top_srcdir)/data/marks_ita.dat \
  $(top_srcdir)/data/marks_ita_rot1.dat \
  $(top_srcdir)/data/marks_ita_rot2.dat \
  $(top_srcdir)/data/marks_ita_rot_c1043.dat \
  $(top_srcdir)/data/marks_ita_rot_c1057.dat \
+ $(top_srcdir)/data/marks_nord.dat \
  $(top_srcdir)/data/marks_nord_rot1.dat \
  $(top_srcdir)/data/marks_nord_rot2.dat \
  $(top_srcdir)/data/marks_nord_rot_c1043.dat \

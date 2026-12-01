@@ -54,7 +54,7 @@ endif
 * cerco nella dir di default
 idum1=read(filein)
 if(sublin(idum1,1)!=0)
- filein2='/autofs/nfshomes/eminguzzi/server/util/grads/dat/marks_'filein'.dat'
+ filein2='/usr/share/ma_utils/marks_'filein'.dat'
  idum2=read(filein2)
  if(sublin(idum2,1)!=0)
   say "Shape file non trovato:"
