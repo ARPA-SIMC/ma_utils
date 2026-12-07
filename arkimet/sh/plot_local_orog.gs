@@ -60,7 +60,8 @@ endif
 if (opt_out="c")
   'set clevs 0 100 200 500 750 1000 2000 3000'
   'set ccols 45 37 35 32 72 74 76 84 87'
-  'd z'
+  'd dist'
+*  'd z'
   'run 'cbarn_white.gs
 
 * Disegno di nuovo, mettendo in azzurro il mare.
@@ -68,7 +69,8 @@ if (opt_out="c")
 * aggiungo un buffer per evitare problemi, forse dovuti al troncamento grib (?)
   'set clevs -0.02 0.02 0.05 0.15 100 200 500 750 1000 2000 3000'
   'set ccols 37 45 37 45 37 35 32 72 74 76 84 87'
-  'd z'
+  'd dist'
+*  'd z'
 
 endif
 
@@ -76,7 +78,8 @@ if (opt_out="n")
   'set gxout grid'
   'set ccolor 2'
   'set digsiz 0.15'
-  'd z'
+  'd dist'
+*  'd z'
 endif
 
 if(proj="GEO")
